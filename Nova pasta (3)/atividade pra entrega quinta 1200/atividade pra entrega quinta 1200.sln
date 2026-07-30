@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+# SharpDevelop 5.2
+VisualStudioVersion = 12.0.20827.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "atividade pra entrega quinta 1200", "atividade pra entrega quinta 1200\atividade pra entrega quinta 1200.csproj", "{6F704E94-275E-43E3-A526-07E344ECEC25}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F704E94-275E-43E3-A526-07E344ECEC25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F704E94-275E-43E3-A526-07E344ECEC25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F704E94-275E-43E3-A526-07E344ECEC25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F704E94-275E-43E3-A526-07E344ECEC25}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

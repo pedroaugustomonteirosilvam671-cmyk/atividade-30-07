@@ -1,0 +1,3 @@
+C:\Nova pasta (3)\atividade pra entrega quinta 1200\atividade pra entrega quinta 1200\obj\Debug\atividade pra entrega quinta 1200.csprojResolveAssemblyReference.cache
+C:\Nova pasta (3)\atividade pra entrega quinta 1200\atividade pra entrega quinta 1200\obj\Debug\atividade_pra_entrega_quinta_1200.MainForm.resources
+C:\Nova pasta (3)\atividade pra entrega quinta 1200\atividade pra entrega quinta 1200\obj\Debug\atividade pra entrega quinta 1200.csproj.GenerateResource.Cache
